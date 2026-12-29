@@ -1,0 +1,16 @@
+#abs{
+    height: 300px;
+    width: 450px;
+    background-color: rgb(198, 103, 154);
+}
+#rel{
+    height: 20vh;
+    width: 50vw;
+    background-color: aqua;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+#main 

@@ -1,0 +1,89 @@
+#box{
+    height: 200px;
+    width: 200px;
+    background-color: crimson;
+    position: relative;
+    top: 2vh;
+    left: 6vw;
+    animation-name:rotatebox , shape , colorchange ;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-delay: 2s;
+}
+
+#box:hover{
+    animation-play-state: paused;
+}
+
+@keyframes rotatebox {
+    from{
+        transform: rotate(3deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes shape{
+    to{
+        border-radius: 80%;
+    }
+}
+
+@keyframes colorchange{
+    20%{
+        background-color: black;
+    }
+     40%{
+        background-color: rgb(240, 30, 30);
+    }
+     60%{
+        background-color: rgb(177, 136, 174);
+    }
+     80%{
+        background-color: rgb(91, 20, 172);
+    }
+     100%{
+        background-color: rgb(73, 162, 13);
+    }
+}
+
+#container{
+    height: 100vh;
+    width: 100vw;
+    background-image:url(./assests/home-hero.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    animation-name: bgimage;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-timing-function: linear;
+    animation-duration: 5s;
+}
+
+@keyframes bgimage {
+    25%{
+        background-image: url(./assests/logo-mark.png);
+    }
+}
+
+#bounce{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    animation-name: bounce;
+    /* animation-delay: 2s; */
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+    animation-duration: 2s;
+}
+
+@keyframes bounce {
+    to{
+        transform: translate(1000px);
+    }
+}

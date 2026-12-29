@@ -1,0 +1,78 @@
+#box{
+    height: 200px;
+    width: 200px;
+    background-color: darkmagenta;
+    position: relative;
+    top: 5vh;
+    left: 10vw;
+    animation-name:rotatebox, shape,colorchange;
+    animation-timing-function: linear;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-delay: 2s;
+}
+#box :hover{
+    animation-play-state: paused;
+    
+}
+@keyframes rotatedbox{
+    from{
+        transform: rotated(3deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+@keyframes changecolor {
+    20%{
+        background-color: red;
+        40%{
+            background-color: pink;
+            60%{
+
+                background-color: coral;
+                100%{
+
+                }
+            }
+        }
+    }
+
+}
+#container{
+    height: 100vh;
+    width:100vw;
+    background-image: url(./assets/image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    animation-name: bgchange;
+    animation-timing-function: ease-in-out;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+    animation-duration: 5s;
+
+}
+@keyframes bgimage{
+    25%{
+        background-image: url(./assets/flower.jpg);
+    }
+}
+#bounce{
+    height: 200px;
+    width: 200px;
+    background-color: blueviolet;
+    animation-name: bounce;
+    /* animation-delay: 2S; */
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-duration: 2S ;
+}
+@keyframes bounce {
+    to{
+        transform: translate(1000px);
+    }
+}

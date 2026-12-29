@@ -1,0 +1,18 @@
+*{
+    margin: 0px;
+    padding: 0;
+}
+
+
+div{
+    height: 300px;
+    width: 500px;
+    background-color: rgb(12, 44, 188);
+    padding:14PX 55PX 30PX 10PX;
+    margin: 20px;
+    border: black 30PX solid;
+}
+#div1{
+    box-sizing: border-box;
+    background-color: brown;
+}

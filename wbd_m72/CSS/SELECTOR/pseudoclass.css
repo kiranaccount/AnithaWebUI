@@ -1,0 +1,45 @@
+#box{
+    height: 200px;
+    width: 300;
+    background-color: brown;
+}
+#box:hover{
+    background-color: aqua;
+    border-radius: 50% ;
+}
+#cont :hover{
+    color: black;
+}
+a
+a:visited{
+    color: darkorchid;
+}
+
+/*----------------------------------*/
+
+a:active{
+    color: blue;
+
+}
+/* first child nth child last child */
+#container h1:first-child{
+    color: darkorange;
+}
+section h1 :first-of-type{
+    color: blanchedalmond;
+}
+#container h1 :nth-last-child(3){
+    color: blue;
+}
+#container h1:last-child{
+    color: forestgreen;
+}
+/* even */
+#container h1:nth-child(2n){
+    color: brown;
+}
+#container h1:nth-child(2n){
+    color: blueviolet;
+}
+
+

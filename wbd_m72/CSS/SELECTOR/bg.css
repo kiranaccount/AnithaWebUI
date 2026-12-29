@@ -1,0 +1,69 @@
+#abs{
+    height: 300px;
+    width: 450px;
+    background-color: rgb(198, 103, 154);
+}
+#rel{
+    height: 20vh;
+    width: 50vw;
+    background-color: aqua;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+#main-block {
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(242, 40, 67);
+    background-image: url(./assets/pic);
+    background-image: url(./assets/closeup-scarlet-macaw-from-side-view-scarlet-macaw-closeup-head.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    
+
+}
+#block2{
+    height:100vh;
+    width: 100wh;
+    background-color: brown;
+}
+#liner{
+    height: 80vh;
+    background-color: chartreuse;
+    background-image:linear-gradient(pink 50%, green 20%,blue);
+
+
+}
+#radial{
+    height: 300px;
+    width: 300px;
+    background-image: radial-gradient(circle,red 70% ,rgb(24, 208, 214) 30%, green 205 20% ,rgb(200, 34, 117));
+}
+#conic{
+    height: 300px;
+    width: 300px;
+    background-image:conic-gradient(green,pink,blue);
+    border-radius: 0%;
+}
+h1{
+    font-size: 115px;
+    color: transparent;
+    background-clip: text;
+    background-image: -webkit-linear-gradient(90deg, blue ,green);
+    width: fit-content;
+    
+
+}
+div{
+    height: 300px;
+    width: 500px;
+    background-color: darkorange;
+    padding: black 3px solid;
+}
+
+
+

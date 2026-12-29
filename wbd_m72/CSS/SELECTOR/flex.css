@@ -1,0 +1,47 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: cornflowerblue;
+
+}
+section{
+    border: 5px solid red;
+    display: flex;
+    height: 90vh;
+    /* justify-content: row; */
+    /* align-content: space-evenly; */
+    /* align-items: center; */
+    /* flex-wrap: wrap; */
+    gap: 50px 50px;
+    flex-direction: row;
+    /* padding: 25px; */
+}
+#item1{
+    /* order: 4; */
+    /* align-self: center; */
+    /* flex-basis: 200px; */
+    flex-shrink: 0;
+    flex-grow: 1;
+}
+#item2{
+    /* order: 5; */
+    flex-shrink: 0;
+    
+}
+#item3{
+    order: 7;
+}
+#item3{
+    order: 3;
+
+}
+#item4{
+    order: 2;
+
+}
+#item6{
+    order: 1;
+}
+#item7{
+    order: 6;
+}

@@ -1,0 +1,13 @@
+/* attribute name */
+/* input[name]{
+    background-color: blue;
+} */
+/* attribute name and value */
+/* input[type="tel"]{
+    background-color: brown;
+} */
+/* ends with(~)or(*) */
+/* input[placeholder*="name"]{
+    background-color: blueviolet;
+} */
+/* ends with($) */

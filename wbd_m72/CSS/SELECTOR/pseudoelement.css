@@ -1,0 +1,44 @@
+/*first letter  */
+#para1::first-letter{
+     color: blueviolet;
+     font: size 50px;;
+}
+#head1::first-letter{
+     color: blueviolet;
+     font: size 50px;;
+
+}
+/* first line */
+#para1::first-line{
+     color: blueviolet;
+     font: size 50px;;
+
+}
+
+/* ul li{
+    color: chartreuse;
+} */
+
+#items li::marker{
+    color: navy;
+    content:"😎";
+    font-size: 20px;
+}
+
+input::placeholder{
+    color: brown;
+    font-family: cursive;
+}
+
+#para1::selection{
+    background-color: brown;
+    color: cyan;
+}
+
+#big::after{
+    content: " same";
+}
+
+#big::before{
+    content:"we ";
+}

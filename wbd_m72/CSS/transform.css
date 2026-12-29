@@ -1,0 +1,33 @@
+
+
+div{
+    height: 200px;
+    width: 300px;
+    background-color: brown;
+}
+#trans:hover{
+    transform: translate(300px);
+    transition-timing-function:linear ;
+    transition-duration: 5s;
+    transition-property: all;
+    transition-delay: 2s;
+}
+#rot:hover{
+    transform: rotate(3deg);
+    /* transform: rotateX('angle'); */
+    /* transform: rotateY('angle'); */
+    /* transform: rotateZ('32'); */
+}
+#scl:hover{
+    transform:scale(1.1);
+    /* transform: scaleX(); */
+    /* transform: scaleY(); */
+    
+    
+    
+}
+#skw:hover{
+    transform: skew(9deg);
+    /* transform: skewX(); */
+    /* transform: skewY(); */
+}
